@@ -40,7 +40,10 @@ Here are the tables you care about:
 
 There are a lot of these. See `man signal` for the full list. I'm going to just
 list the few I've gotten frequently here. I've mostly gotten them when trying
-to run Java programs or many tasks with `parallel`.
+to run Java programs or many tasks with `parallel`. The best way to resolve
+these types of errors is to check the `stdout` and `stderr` files that were
+written for your job. In the case of GATK, I find it is usually a Java virtual
+machine memory problem.
 
 | Code   | Name      | Meaning                                 |
 |--------|-----------|-----------------------------------------|
