@@ -36,7 +36,7 @@ Here are the tables you care about:
 | `-11` | `JOB_EXEC_OVERLIMIT_WT`   | Job exceeded a walltime limit                   | Increase walltime allocation, or try to shorten tasks              |
 | `-12` | `JOB_EXEC_OVERLIMIT_CPUT` | Job exceeded a CPU time limit                   | Increase time allocation, or try to decrease the size of the tasks |
 
-## Exit Status >127
+## Exit Status >=127
 
 There are a lot of these. See `man signal` for the full list. I'm going to just
 list the few I've gotten frequently here. I've mostly gotten them when trying
